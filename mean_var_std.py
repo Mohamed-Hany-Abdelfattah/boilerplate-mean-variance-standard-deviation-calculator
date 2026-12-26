@@ -19,9 +19,9 @@ def calculate(numbers):
     calculations = {}
     for name, func in functions.items():
         calculations[name] = [
-            func(matrix, axis=0).tolist(),  # columns
-            func(matrix, axis=1).tolist(),  # rows
-            func(matrix).tolist()           # all elements
+            func(matrix, axis=0).tolist(),
+            func(matrix, axis=1).tolist(),
+            func(matrix).tolist()
         ]
 
     return calculations
